@@ -1,4 +1,4 @@
-# Code Language Model Training and Evaluation Framework
+# Code Watermark for LLMs Training and Evaluation Framework
 
 This repository contains a comprehensive Python-based framework for training and evaluating code language models with watermarking capabilities. The project supports supervised fine-tuning (SFT), reinforcement learning (RL) training, and watermarked inference across multiple programming languages.
 
